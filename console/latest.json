@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "build": 100,
+  "url": null,
+  "published": false,
+  "release_notes": "Initial AirGap Console release: offline interactive terminal, selective radio commands, animated radar, blackout timer, session command log and automatic update prompts."
+}
