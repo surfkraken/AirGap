@@ -10,9 +10,9 @@ Take control of your iPhone's connectivity without hunting through Settings. Go 
 
 ## Install the shortcut
 
-### [Download AirGap for iOS](https://www.icloud.com/shortcuts/dddeaf73ea6c4cc5b2a977334c76d152)
+### [Download AirGap for iOS](https://www.icloud.com/shortcuts/2b27de08a2f247149921bf44eefe6ab7)
 
-**Version 1.0 | Build 105**
+**Version 1.0 | Build 106**
 
 Open the link on your iPhone and add AirGap to Apple Shortcuts. No companion app required.
 
@@ -43,6 +43,10 @@ AirGap does not capture your current settings, collect network names, carrier de
 **Important:** AirGap applies predefined settings, not a snapshot. It is not verified RF isolation and may interrupt calls, connected accessories, and communications. VPN configuration, hotspot configuration, satellite services, and location settings are not changed directly.
 
 ## Release history
+
+### Version 1.0 | Build 106
+
+Updated signed iCloud release.
 
 ### Version 1.0 | Build 105
 
